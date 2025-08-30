@@ -1,0 +1,15 @@
+[package]
+name = "files_integrity"
+version = "0.0.1"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+name = "files_integrity"
+
+# reminder - do not use workspace deps
+[dependencies]
+hdi = { path = "../../../../hdi" }
+
+serde = "1.0"
+holochain_serialized_bytes = "0.0.56"

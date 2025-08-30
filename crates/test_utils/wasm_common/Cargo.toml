@@ -1,0 +1,19 @@
+[package]
+name = "holochain_test_wasm_common"
+version = "0.6.0-dev.15"
+authors = ["thedavidmeister", "thedavidmeister@gmail.com"]
+edition = "2021"
+description = "Common code for Wasm testing for Holochain"
+license = "Apache-2.0"
+documentation = "https://docs.rs/holochain_test_wasm_common"
+
+[lib]
+name = "holochain_test_wasm_common"
+crate-type = ["cdylib", "rlib"]
+path = "src/lib.rs"
+
+# reminder - do not use workspace deps
+[dependencies]
+hdk = { path = "../../hdk", version = "^0.6.0-dev.15"}
+holochain_serialized_bytes = "0.0.56"
+serde = "1.0"

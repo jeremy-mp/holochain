@@ -1,0 +1,28 @@
+[package]
+name = "fixt"
+version = "0.6.0-dev.3"
+description = "minimum viable fixtures"
+license = "Apache-2.0"
+repository = "https://github.com/holochain/holochain"
+documentation = "https://docs.rs/fixt"
+authors = ["Holochain Core Dev Team <devcore@holochain.org>"]
+keywords = ["holochain", "holo", "test", "fixture"]
+categories = ["development-tools::testing"]
+edition = "2021"
+
+# reminder - do not use workspace deps
+[dependencies]
+holochain_serialized_bytes = "=0.0.56"
+lazy_static = "1.4"
+parking_lot = "0.12"
+paste = "1.0.12"
+rand = "0.9"
+serde = { version = "1.0", features = ["derive"] }
+strum = "0.18.0"
+strum_macros = "0.18.0"
+
+[lints]
+workspace = true
+
+[features]
+fixt = []

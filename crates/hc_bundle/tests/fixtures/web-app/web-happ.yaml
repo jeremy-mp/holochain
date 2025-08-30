@@ -1,0 +1,7 @@
+---
+manifest_version: "0"
+name: fixture-web-app
+ui:
+  path: "./ui.zip"
+happ:
+  path: "../my-app/fixture-app.happ"

@@ -1,0 +1,11 @@
+---
+manifest_version: "0"
+name: another dna
+integrity:
+  network_seed: 00000000-0000-0000-0000-000000000000
+  properties: ~
+  zomes:
+    - name: zome1
+      path: ./zomes/zome21.wasm
+    - name: zome2
+      path: ./zomes/zome22.wasm

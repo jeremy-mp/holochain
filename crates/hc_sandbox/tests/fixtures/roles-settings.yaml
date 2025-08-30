@@ -1,0 +1,12 @@
+role-1:
+  type: provisioned
+  membrane_proof: ~
+  modifiers:
+    network_seed: some random network seed
+    properties: some properties in the manifest
+role-2:
+  type: provisioned
+  membrane_proof: ~
+  modifiers:
+    network_seed: another random network seed
+    properties: some properties in the manifest
